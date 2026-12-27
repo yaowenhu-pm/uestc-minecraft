@@ -9,7 +9,7 @@
 
 经纬度 → Minecraft 坐标换算依赖 arnis 的 local 投影：
 x 轴对应经度（西→东 0→W），z 轴对应纬度（北→南 0→H），
-四至与宽高从存档目录的 metadata.json 读取。
+四至与宽高由下方常量指定，切换校区时请根据新存档的 metadata.json 同步更新。
 """
 import json
 import sys
